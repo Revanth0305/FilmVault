@@ -51,7 +51,7 @@ npm run build
 
 ```
 src/
-  assets/
+  assests/
   components/
   hooks/
   pages/
